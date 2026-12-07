@@ -1,0 +1,62 @@
+task,event_type,days_until_event,priority
+Confirm final guest count with client,Wedding,1,High
+Resolve missing catering order,Banquet,1,High
+Check emergency exits and safety equipment,Conference,0,High
+Repair broken microphone before presentation,Conference,0,High
+Arrange replacement staff for absent team member,Festival,0,High
+Fix incorrect seating chart before guests arrive,Wedding,0,High
+Confirm vendor arrival time,Wedding,1,High
+Resolve payment issue with rental company,Banquet,2,High
+Prepare weather backup plan,Festival,1,High
+Verify food allergy information with kitchen,Banquet,1,High
+Replace damaged stage equipment,Concert,0,High
+Contact client about urgent schedule change,Wedding,1,High
+Confirm security coverage for tonight,Concert,0,High
+Correct room setup before attendee check-in,Conference,0,High
+Address double booking in main hall,Banquet,2,High
+Finalize event timeline due this afternoon,Wedding,0,High
+Check power and lighting issue in ballroom,Concert,1,High
+Replace missing tables before doors open,Banquet,0,High
+Print updated staff contact list,Conference,5,Medium
+Review decorations with event coordinator,Wedding,4,Medium
+Check inventory of serving supplies,Banquet,6,Medium
+Send parking information to attendees,Conference,3,Medium
+Update volunteer assignments for festival,Festival,4,Medium
+Confirm table numbers with catering team,Wedding,3,Medium
+Prepare name badges for business meeting,Conference,5,Medium
+Review music playlist with client,Wedding,6,Medium
+Restock cleaning supplies in storage,Banquet,7,Medium
+Check banner placement around venue,Festival,3,Medium
+Send setup reminder to event staff,Concert,4,Medium
+Organize registration materials,Conference,5,Medium
+Inspect extra chairs in storage room,Banquet,6,Medium
+Update vendor phone numbers,Wedding,7,Medium
+Prepare directional signs for guests,Festival,3,Medium
+Review room layout with supervisor,Conference,4,Medium
+Confirm linen colors with rental vendor,Wedding,5,Medium
+Create staff break schedule,Concert,3,Medium
+Check supply levels for welcome table,Banquet,6,Medium
+Organize event documents in shared folder,Conference,7,Medium
+Archive photos from last month's event,Wedding,20,Low
+Research new centerpiece ideas,Wedding,25,Low
+Organize old paperwork in office,Conference,30,Low
+Update general venue information brochure,Banquet,18,Low
+Review optional decoration ideas,Festival,22,Low
+Clean up old draft event schedules,Conference,16,Low
+Create list of possible future vendors,Wedding,28,Low
+Sort unused office stationery,Banquet,24,Low
+Review feedback from previous season,Festival,21,Low
+Update non-urgent staff reference notes,Concert,19,Low
+Research future client package ideas,Wedding,35,Low
+Organize archived menu examples,Banquet,26,Low
+Refresh the venue inspiration board,Conference,32,Low
+Review optional social media post ideas,Festival,17,Low
+Sort old event photographs by date,Concert,29,Low
+Update general office supply list,Conference,23,Low
+Collect ideas for next year's theme,Festival,40,Low
+Review old floor plan examples,Banquet,27,Low
+Organize past event evaluation forms,Conference,31,Low
+Draft ideas for future staff appreciation,Concert,34,Low
+Prepare optional decoration inspiration,Wedding,24,Low
+Sort archived event paperwork,Banquet,33,Low
+Review future venue improvement ideas,Conference,38,Low
